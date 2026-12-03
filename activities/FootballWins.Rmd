@@ -172,4 +172,6 @@ That doesn't mean those factors don't matter — the linear model showed that po
 
 What's the difference between what the linear model tells you and what the logistic model tells you? Which would you use to write a preview story about whether a team is likely to finish with a winning record, and why?
 
-ANSWER HERE
+The linear model tells you the strength and direction of the relationship between one dependent variable and two or more independent variables. This helps examine which independent variable is the most impactful on the dependent variable. However, the logistic models predicts the probability of something occurring, like games won based on takeaways or giveaways. The factors in the logistic model can also factor multiple independent variables, but it's more about the probability than the strength and direction being visualized in the linear model.
+
+I would use the logistic model to preview a team's likelihood of finishing with a winning record. This model relies more on the probability of their success based on factors like points scored throughout the season, yards gained, takeaways and points scored. It uses the same factors used in the linear model, but the linear model focuses on the relationship of factors than probability of an outcome, which is what the story focuses on.
