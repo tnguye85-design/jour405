@@ -82,13 +82,15 @@ The results from our correlation analysis show the strength of the relationships
 
 Which of these three factors - Yards Gained, Takeaways and Points Scored - have the most impact on wins? Are there any that do not seem impactful at all?
 
-ANSWER HERE
+Points scored seem to have the most impact on wins. There's a medium-sized bubble for the correlation between points scored and yard gains, but this would make sense because shorter yards doesn't always secure a touchdown. Yards gain would be a good factor to determine wins, but there's no bubble for takeaways, which doesn't make this factor as influential for wins. Wins and points scored also have a medium-sized bubble, but it's the largest bubble for wins besides the correlation because wins and wins (which doesn't help me much in this analysis). Takeaways don't seem to be as impactful or at all, as they takeaways and wins have a smaller correlation bubble compared to other factors.
 
 ## Using the Model (3 points)
 
 Without using the words "multiple regression model", describe how you could use this model to cover a team or game.
 
-ANSWER HERE
+This model takes multiple factors, such as yards gained, points scored, takeaways and wins, to visualize the correlation between the different factors/multiple independent variables and a single dependent variable. If wins is the dependent variable, we can analyze how the other factors impact the success of a team throughout a season.
+
+I would use this model to cover how teams are scoring during a game and analyze, at the end, which of the independent variables impacted the win more to explain to readers how the success happened. This could also be used to explain past games if I was following the whole season-- this model can explain if there's a pattern in the team's win, such as which independent variables have consistently helped them.
 
 # Logistic Regression
 
