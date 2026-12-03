@@ -155,7 +155,7 @@ exp(coef(turnover_model))
 
 Evaluate the model and the odds ratio. Is the result significant and how much of an odds multiplier is each additional turnover?
 
-ANSWER HERE
+The result of the turnover margin is 1.3921570, so it is significant/helps the team's odds because the value is above 1. Each additional turnover has an odds multiplier of about 39.2% based on this. The result is also significant because the turnover_margin p-value is 0.00709. 
 
 ## A Word of Caution
 
