@@ -56,7 +56,7 @@ The coefficients tell us the estimated effect of each independent variable on th
 
 Is this a useful model, based on what you've seen? Why?
 
-ANSWER HERE
+This is a useful model because, if you know how to read the results, you can see how the typical prediction in the model deviates from the number of wins. This would give a journalist data to question and examine what the difference the RSE shows means. The two R-squareds shows variability explained by the model, so the randomness of data can be analyzed to show it's a good fit for the model. The F-statistic is also useful because that, combined with the p-value, can help a journalist understand whether the model is statistically significant or not; the answer can help the journalist find another avenue to analyze the data if necessary.
 
 ## Correlation Analysis
 
