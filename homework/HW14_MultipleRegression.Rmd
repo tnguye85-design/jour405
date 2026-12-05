@@ -1,6 +1,6 @@
 ---
 title: "Multiple Regression Analysis: Maryland Voter Turnout"
-name: "YOUR NAME HERE"
+name: "Tien Nguyen"
 ---
 
 # Introduction
@@ -26,7 +26,9 @@ head(md_turnout)
 
 Before building our model, let's explore the data to understand the variables and their relationships. Examine the correlation matrix to see how the independent variables relate to each other and to the dependent variable (voter turnout). Which variables seem to be correlated? Are there any that are not correlated at all? Also look at the multiple scatterplots. Which variables seem to have a linear relationship with the dependent variable? Which do not?
 
-ANSWER HERE
+The variables that seem to be correlated are income and percentage of voters with a bachelor's degree or higher and income and percentage unemployed. The variables most correlated to voter turnout seem to be income, voters with a bachelor's degree or higher, percentage of those unemployed, median age and percentage of white voters. Variables that don't seem to be correlated are median age and percentage of white voters, median age and income and median age and percentage of unemployed.
+
+The scatterplots show a linear relationship between all of the independent variables and voter turnout. However, there's a negative linear relationship between voter turnout and percentage of unemployed and the population. The population scatterplot is heavily skewed to the right due to the extreme outliers that pull it to the right. Otherwise, this scatterplot mainly clusters between 0 to 250,000. 
 
 ```{r}
 # Summary statistics
