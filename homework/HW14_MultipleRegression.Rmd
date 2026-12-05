@@ -28,7 +28,7 @@ Before building our model, let's explore the data to understand the variables an
 
 The variables that seem to be correlated are income and percentage of voters with a bachelor's degree or higher and income and percentage unemployed. The variables most correlated to voter turnout seem to be income, voters with a bachelor's degree or higher, percentage of those unemployed, median age and percentage of white voters. Variables that don't seem to be correlated are median age and percentage of white voters, median age and income and median age and percentage of unemployed.
 
-The scatterplots show a linear relationship between all of the independent variables and voter turnout. However, there's a negative linear relationship between voter turnout and percentage of unemployed and the population. The population scatterplot is heavily skewed to the right due to the extreme outliers that pull it to the right. Otherwise, this scatterplot mainly clusters between 0 to 250,000. 
+The scatterplots show a linear relationship between all of the independent variables and voter turnout. However, there's a negative linear relationship between voter turnout and percentage of unemployed and the population. The population scatterplot is heavily skewed to the right due to the extreme outliers that pull it to the right. Otherwise, this scatterplot mainly clusters between 0 to 250,000. The scatterplots with the strongest positive linear relationships are voter turnout with income, percentge of unemployed voters and percentage of voters with a bachelor's degree or higher. The others have dense clusters with a few outliers that pull the linear relationship towards the right-end of the graph.
 
 ```{r}
 # Summary statistics
