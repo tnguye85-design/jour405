@@ -89,7 +89,11 @@ The coefficients tell us the estimated effect of each independent variable on th
 
 Examine the output of the model, checking the coefficients, residuals, and overall model fit. How well does this multiple variable model predict turnout? Do any of the variables seem to be insignificant? Is this a useful model, based on what you've seen? Why?
 
-ANSWER HERE
+This is a useful model based on the multiple R-squared of 0.8539 (which can be converted to 85.4%). 85.4% of the variation in the model can be explained by the predictor variables. The variables that are statistically insignificant are population (p-value of 0.78146), percentage of voters with a bachelor's degree or higher (p-value of 0.83677) and percentage of unemployed voters (p-value of 0.15571) because these values are higher than 0.05.
+
+The variables with a positive coefficient lower than 0.05 are income (0.000000966282), median age (0.003411427775) and percentage of white voters (0.104061694857). Since they are positive, these variables seem to have a statistically significant impact on voter turnout. The p-values for these variables (0.00489, 0.04042 and 0.01239, respectively) are also lower than 0.05, making them statistically significant and a useful model to examine which variables in the model well-represent the actual data.
+
+Looking at the residuals, voter turnout percentage can range from -0.054193 to 0.024262. There's a low difference between the actual data and the model's predictions. The model seems to center around 0.000494; the data is extremely close to 0, meaning that the model centers around the actual data but some deviance can occur. Overall, the model fits the data well based on the residual results not being too far off from 0.
 
 ```{r}
 # Build initial model with all predictors
