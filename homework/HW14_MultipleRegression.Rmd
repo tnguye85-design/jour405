@@ -93,7 +93,7 @@ This is a useful model based on the multiple R-squared of 0.8539 (which can be c
 
 The variables that are statistically insignificant are population (p-value of 0.78146), percentage of voters with a bachelor's degree or higher (p-value of 0.83677) and percentage of unemployed voters (p-value of 0.15571) because these values are higher than 0.05.
 
-The variables with a positive coefficient lower than 0.05 are income (0.000000966282), median age (0.003411427775) and percentage of white voters (0.104061694857). Since they are positive, these variables seem to have a statistically significant impact on voter turnout. The p-values for these variables (0.00489, 0.04042 and 0.01239, respectively) are also lower than 0.05, making them statistically significant and a useful model to examine which variables in the model well-represent the actual data.
+The variables with a positive coefficient lower than 0.05 are income (0.000000966282), median age (0.003411427775) and percentage of white voters (0.104061694857). Since they are positive, these variables seem to have a statistically significant impact on voter turnout. The p-values for these variables (0.00489, 0.04042 and 0.01239, respectively) are also lower than 0.05, making them statistically significant and a useful model to examine which variables in the model well-represent the actual data. Higher income correlates with higher voter turnout; counties with older populations still cluster at the left-end of the graph, but there's still a good amount of voter participation in older populations; white voters tend to have a higher voter turnout.
 
 Looking at the residuals, voter turnout percentage can range from -0.054193 to 0.024262. There's a low difference between the actual data and the model's predictions. The model seems to center around 0.000494; the data is extremely close to 0, meaning that the model centers around the actual data but some deviance can occur. Overall, the model fits the data well based on the residual results not being too far off from 0.
 
@@ -111,7 +111,7 @@ Create three alternative models by adding or removing variables to see if we can
 
 Model 2 (income of voters) performed significantly worse than the other models; its adjusted R-squared is 0.1656268 compared to the full model's adjusted R-squared of 0.8022713. About 80.23% of the full model's variance can be explained by the model when accounting for the number of variables, but 16.56% of the variance (a slightly moderate percentage in comparison to the other variables) can be explained by income of voters.
 
-Model 3 (median age) performs significantly poorly, too. Its adjusted R-squared is 0.2111296, so about 21.11% of the variance can be explained by the median age of voters. Models 2 and 3 don't explain voter turn out as well as Model 4 (percentage of white voters), which has an adjusted R-squared of about 45.70%. Compared to Models 2 and 3, this percentage suggests that percentage of white voters can improve the model's performance moderately well.
+Model 3 (median age) performs significantly poorly, too. Its adjusted R-squared is 0.2111296, so about 21.11% of the variance can be explained by the median age of voters. Models 2 and 3 don't explain voter turn out as well as Model 4 (percentage of white voters), which has an adjusted R-squared of about 45.70%. Compared to Models 2 and 3, this result suggests that percentage of white voters can improve the model's performance moderately well.
 
 ```{r}
 # Model 2
@@ -151,4 +151,8 @@ ggplot(model_comparison, aes(x = reorder(Model, Adjusted_R_squared), y = Adjuste
 
 Without using the words "multiple regression model", describe how you could use this analysis to cover an election or voter participation story.
 
-ANSWER HERE
+Analyzing multiple predictors/independent variables in correlation to voter turnout allows a reporter to explain the factors that can influence voter participation during elections. When looking at the multiple R-squared values of various independent variables (e.g., income of voters, education levels, racial composition, etc.), a reporter can explain how much of a percentage of variability in the data can be explained by a predictor model.
+
+On the other hand, the adjusted R-squared results of each independent variable can explain how much the predictor model fits the actual data when accounting for how many variables there are. There may be differences between the multiple and adjusted R-squared values, but this difference can be used by a reporter to analyze which independent variables truly improve the model's voter turnout data (based on the adjusted R-squared).
+
+A reporter can further examine how statistically significant the independent variables are to overall voter turnout if the coefficients are lower than 0.05. These variables can explain the relationship between voter turnout and socioeconomic and age demographics, such as the relationship direction and strength between older voters and voter participation, higher income correlated to higher voter participation, racial composition and increased voter participation, etc.
