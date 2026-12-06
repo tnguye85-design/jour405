@@ -109,19 +109,21 @@ summary(initial_model)
 
 Create three alternative models by adding or removing variables to see if we can improve the model's performance. Turnout will always be the dependent variable, but you should alter the independent variables by removing or adding some. Then compare the models using adjusted R-squared values. Are any of the models significantly better than the others?
 
-ANSWER HERE
+Model 2 (income of voters) performed significantly worse than the other models; its adjusted R-squared is 0.1656268 compared to the full model's adjusted R-squared of 0.8022713. About 80.23% of the full model's variance can be explained by the model when accounting for the number of variables, but 16.56% of the variance (a slightly moderate percentage in comparison to the other variables) can be explained by income of voters.
+
+Model 3 (median age) performs significantly poorly, too. Its adjusted R-squared is 0.2111296, so about 21.11% of the variance can be explained by the median age of voters. Models 2 and 3 don't explain voter turn out as well as Model 4 (percentage of white voters), which has an adjusted R-squared of about 45.70%. Compared to Models 2 and 3, this percentage suggests that percentage of white voters can improve the model's performance moderately well.
 
 ```{r}
 # Model 2
-model2 <- lm(turnout ~ REPLACE ME, data = md_turnout)
+model2 <- lm(turnout ~ income, data = md_turnout)
 summary(model2)
 
 # Model 3
-model3 <- lm(turnout ~ REPLACE ME, data = md_turnout)
+model3 <- lm(turnout ~ median_age, data = md_turnout)
 summary(model3)
 
 # Model 4
-model4 <- lm(turnout ~ REPLACE ME, data = md_turnout)
+model4 <- lm(turnout ~ pct_white, data = md_turnout)
 summary(model4)
 
 # Compare models
