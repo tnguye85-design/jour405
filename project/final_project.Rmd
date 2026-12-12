@@ -12,6 +12,8 @@ library(tidyverse)
 # Final project submission
 
 I calculated violent rates per year. The crime years are from 2015 to 2024, and the schools I pooled the data from are Bowie State; Coppin State; Frostburg University; Salisbury University; Towson University; University of Maryland, Eastern Shore; UMBC; UMD, College Park; and University of Maryland, Baltimore.
+
+All violent crime categories (murder, negligent manslaughter, rape, fondling, incest, statutory rape, robbery and aggarvated assault) were grouped into the same category ('violent') using mutate. I then separated the columns (using group_by) into the different main campuses and crime years to observe the crime trends over different years. Rather than grouping all the years into a single column, this helps me see which years had how many crime rates. I also calculated crime rates per 1,000 enrolled students for each main campus to examine these trends, as looking at the different crime rates per 1,000 enrolled students can help me identify external factors that could contribute to a trend in a given year.  
 ```{r}
 violent_rates_by_year <- USMCrime_primary |>
   mutate(violent = MURD + NEG_M + RAPE + FONDL + INCES + STATR + ROBBE + AGG_A) |>
