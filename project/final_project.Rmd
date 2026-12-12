@@ -19,7 +19,7 @@ The crime years are from 2015 to 2024, and the schools I pooled the data from ar
 
 All violent crime categories (murder, negligent manslaughter, rape, fondling, incest, statutory rape, robbery and aggravated assault) were grouped into the same category ('violent') using mutate. I then separated the columns (using group_by) into the different main campuses and crime years to observe the crime trends over different years. Rather than grouping all the years into a single column, this helps me see which years had how many crime rates. I also calculated crime rates per 1,000 enrolled students for each main campus to examine these trends, as looking at the different crime rates per 1,000 enrolled students can help me identify external factors that could contribute to a trend in a given year.  
 
-The new data frame is successful because it organizes the various violent crime rates into one column with whole numbers by the years and campuses. It is also successfully calculated the crime rates per 1,000 and also organizes it by the years and campuses.  
+The new data frame is successful because it organizes the various violent crime rates into one column with whole numbers by the years and campuses. It is also successfully calculated the crime rates per 1,000 and also organizes it by the years and campuses.  The data from the USMCrime_primary data set is now cleanly organized, including calculating the total of male and female enrollment into one the rates per 1,000 students so I don't have to calculate those results by hand. It is also easier to read, since I don't have to examine the specific crime types individually.
 ```{r}
 violent_rates_by_year <- USMCrime_primary |>
   mutate(violent = MURD + NEG_M + RAPE + FONDL + INCES + STATR + ROBBE + AGG_A) |>
