@@ -31,6 +31,10 @@ violent_rates_by_year <- USMCrime_primary |>
 # Small multiple line charts
 
 In this block, I calculated generated z-scores for each year to find violent crime trends over time. I used multiple linear regression charts for this because it is effective in comparing and visualizing the relationship (violent crime rates per 1,000 students) from 2015-2014 across nine campuses.
+
+Looking at the graphs, University of Maryland, Eastern Shore experienced the highest rate of violent crimes per 1,000 students in 2024. The violent crime count was 20, but we're focusing on rates for this. The violent crime rate was 6.30. In 2022, Bowie State had a peak of violent crimes with a rate of 5.19. In 2024, Bowie State had the second-most highest crime rate with a rate of 4.72. However, when organizing the data from highest to lowest violent crime rate per 1,000 enrolled students, University of Maryland, Eastern Shore appears in the top 10. Bowie State appears the second-most with three years in the top 10 when organizing by violent crime rates (5.19 in 2022, 4.72 in 2024 and 2.83 in 2023). Coppin States appears the third-most in the top 10 (3.62 in 2022 and 2.56 in 2018).
+
+University of Maryland, College Park and Univesity of Maryland, Baltimore appear to have the lowest change in violent crime rates based on the multiple linear regression models. However, it's important to note that UMD, College Park has significantly larger enrollment numbers than, for example, University of Maryland, Eastern Shore (e.g., University of Maryland, Eastern Shore had 3,163 enrolled students in 2024 and UMD, College Park had 41,725 enrolled students in 2024). In 2024, UMD, College Park had a violent crime rate per 1,000 students of 0.58 in comparison to University of Maryland, Eastern's shore rate of 6.30.
 ```{r}
 violent_rates_by_year |>
   ggplot(aes(x = crime_year, y = rate_per_1000)) +
