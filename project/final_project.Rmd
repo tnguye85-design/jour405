@@ -11,7 +11,7 @@ library(tidyverse)
 
 # Final project submission
 
-I calculated 
+I calculated violent rates per year. The crime years are from 2015 to 2024, and the schools I pooled the data from are Bowie State; Coppin State; Frostburg University; Salisbury University; Towson University; University of Maryland, Eastern Shore; UMBC; UMD, College Park; and University of Maryland, Baltimore.
 ```{r}
 violent_rates_by_year <- USMCrime_primary |>
   mutate(violent = MURD + NEG_M + RAPE + FONDL + INCES + STATR + ROBBE + AGG_A) |>
