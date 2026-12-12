@@ -27,10 +27,9 @@ violent_rates_by_year <- USMCrime_primary |>
             rate_per_1000 = 1000 * sum(violent) / sum(source_enrollment_total)) |>
   arrange(desc(rate_per_1000))
 ```
-
 # Small multiple line charts
 
-In this block, I calculated generated z-scores for each year to find violent crime trends over time.
+In this block, I calculated generated z-scores for each year to find violent crime trends over time. I used multiple linear regression charts for this because it is effective in comparing and visualizing the relationship (violent crime rates per 1,000 students) from 2015-2014 across nine campuses.
 ```{r}
 violent_rates_by_year |>
   ggplot(aes(x = crime_year, y = rate_per_1000)) +
