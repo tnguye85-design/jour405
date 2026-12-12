@@ -11,6 +11,28 @@ library(tidyverse)
 
 # Final project submission
 
+I calculated 
+```{r}
+violent_rates_by_year <- USMCrime_primary |>
+  mutate(violent = MURD + NEG_M + RAPE + FONDL + INCES + STATR + ROBBE + AGG_A) |>
+  group_by(institution_name, crime_year) |>
+  summarise(violent = sum(violent),
+            rate_per_1000 = 1000 * sum(violent) / sum(source_enrollment_total)) |>
+  arrange(desc(rate_per_1000))
+```
+
+# Small multiple line charts
+
+In this block, I calculated generated z-scores for each year to find violent crime trends over time.
+```{r}
+violent_rates_by_year |>
+  ggplot(aes(x = crime_year, y = rate_per_1000)) +
+  geom_line() +
+  facet_wrap(~ institution_name) +
+  labs(title = "Violent crimes per 1,000 students, USM main campuses",
+       x = NULL, y = "Rate per 1,000")
+```
+
 
 # Trials, Errors and Lessons
 
