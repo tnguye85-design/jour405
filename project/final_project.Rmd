@@ -119,11 +119,9 @@ This line of code helps compare the z-score calculation to the expected z-score.
 prob_above <- 1 - pnorm(1)
 ```
 
-# Confidence intervals
+# Confidence intervals using poisson.test()
 
 ```{r}
-
-
 
 ```
 
