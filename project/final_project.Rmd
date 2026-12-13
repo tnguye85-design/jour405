@@ -84,14 +84,14 @@ DO NOT RUN YET. REVIEW FIRST.
 ```{r}
 unusual_years <- violent_rates_by_year %>%
   filter(abs(z_score) > 2) %>%
-  arrange(desc(abs(z_score)))
+  arrange(desc(abs(crime_yearz_score)))
 ```
 
 # Display unusual crime years
 
 ```{r}
 unusual_years %>%
-  select(crime_year, rate_per_1000, crime_year_zscore) %>%
+  select(crime_year, rate_per_1000, crime_year_z_score) %>%
   kable(digits = 2)
 
 ```
