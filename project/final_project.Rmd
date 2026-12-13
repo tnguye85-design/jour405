@@ -111,8 +111,6 @@ ggplot(car_thefts, aes(x = month, y = total, color = abs(z_score) > 2)) +
        x = "Year",
        y = "Violent crimes")
 ```
-```
-
 
 
 This line of code helps compare the z-score calculation to the expected z-score. If the calculated z-score is greater than the expected z-score, the null hypothesis is rejected. 
