@@ -133,6 +133,7 @@ USMCrime_primary |>
 ```
 
 # Tests I could run
+
 I think a bar chart would be effective in visualizing violent crime rates across USM campuses. The X-axis could contain the school names, whereas the X-axis shows violent crime rates (I'll have to look at the years of data I have to determine the maximum threshold). I could do year comparisons to analyze if the rates have changed-- maybe comparing a bar chart with 2015 data to a chart with 2024 data. 
 
 My refined hypothesis is: "Across Maryland's four-year public and private nonprofit colleges, is the percentage of students living on campus associated with reported violent crime rates?" I could use percentages instead of rates for these bar charts. The X-axis, in this case, could show the number of students living on campus, but I'm not sure how to incorporate that.
