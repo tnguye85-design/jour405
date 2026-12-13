@@ -69,7 +69,7 @@ violent_rates_by_year <- violent_rates_by_year %>%
 
 # Display the z-scores
 
-I displayed the z-scores to more easily identify 
+I displayed the z-scores to more easily visualize randomized z-scores. This helps identify which z-scores are a specific number of standard deviations above the average.
 
 ```{r}
 violent_rates_by_year %>%
@@ -84,7 +84,7 @@ DO NOT RUN YET. REVIEW FIRST.
 ```{r}
 unusual_years <- violent_rates_by_year %>%
   filter(abs(z_score) > 2) %>%
-  arrange(desc(abs(crime_yearz_score)))
+  arrange(desc(abs(crime_year_z_score)))
 ```
 
 # Display unusual crime years
