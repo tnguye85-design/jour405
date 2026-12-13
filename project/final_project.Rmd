@@ -9,7 +9,7 @@ library(tidyverse)
 
 ```
 
-# Final project submission
+# Final project submission | Calculating violent crimes per 1,000 enrolled students
 
 I calculated violent rates per year by turning the data in USMCrime_primary into a new data frame, violent_rates_by_year. This was done to convert the crime rates on each campus for each crime year into rates per 1,000 enrolled students. Looking at these rates by 1,000 enrolled students ensures each campus (which varies in campus size and enrollment) is fairly compared and have equal standing for heavily varied enrollment numbers and crime rates. This conversion also done because enrollment numbers and crime rates can fluctuate per year, so a fair comparison is ensured through this process. 
 
