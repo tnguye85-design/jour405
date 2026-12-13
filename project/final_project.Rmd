@@ -67,12 +67,48 @@ violent_rates_by_year <- violent_rates_by_year %>%
   ungroup()
 ```
 
+# Display the z-scores
+
+I displayed the z-scores to more easily identify 
+
+```{r}
+violent_rates_by_year %>%
+  select(crime_year, rate_per_1000, crime_year_z_score) %>%
+  head(10) %>%
+  kable(digits = 2)
+```
+
+# Crime years with unusual violent crime rates
+
+DO NOT RUN YET. REVIEW FIRST.
+```{r}
+unusual_years <- violent_rates_by_year %>%
+  filter(abs(z_score) > 2) %>%
+  arrange(desc(abs(z_score)))
+```
+
+# Display unusual crime years
+
+```{r}
+unusual_years %>%
+  select(crime_year, rate_per_1000, crime_year_zscore) %>%
+  kable(digits = 2)
+
+```
+
 This line of code helps compare the z-score calculation to the expected z-score. If the calculated z-score is greater than the expected z-score, the null hypothesis is rejected. 
 
 ```{r}
-prob_above <- 1 - pnorm(z)
+prob_above <- 1 - pnorm(1)
 ```
 
+# Confidence intervals
+
+```{r}
+
+
+
+```
 
 # Trials, errors and lessons
 
