@@ -57,6 +57,8 @@ violent_rates_by_year |>
 
 I used z-scores for each campus, specifically looking at the crime years to find irregular violent crime rates in a given year. For this model, the null hypothesis is that there is no linear relationship between the student enrollment on campus and the reported crime rate. The alternative hypothesis is that there is a linear relationship between student enrollment on campus and the reported crime rate.
 
+This block produces averages for each crime year and the corresponding campus and the standard deviations of violent crime rates per 1,000 enrolled students for each crime year and its corresponding campus. More importantly, the code block produces the z_score for each crime year per 1,000 enrolled students.
+
 ```{r}
 violent_rates_by_year <- violent_rates_by_year %>%
   group_by(crime_year) %>%
