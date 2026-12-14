@@ -85,7 +85,6 @@ violent_rates_by_year %>%
 
 I used confidence intervals to examine the range where violent crime rates per 1,000 enrolled students is likely fall across the nine observed campuses.
 
-
 ```{r}
 umes_result <- poisson.test(
   x = 20,       # Reported incidents
@@ -94,11 +93,15 @@ umes_result <- poisson.test(
 ```
 
 # Rate and confidence interval per 1,000 students
+
+```{r}
 1000 * umes_result$estimate
 1000 * umes_result$conf.int
+```
 
-# For all campuses, you need total enrollment in your summarise
+# For all campuses, you need total enrollment in your summary
 
+```{r}
 violent_rates_by_year <- USMCrime_primary |>
   mutate(violent = MURD + NEG_M + RAPE + FONDL + INCES + STATR + ROBBE + AGG_A) |>
   group_by(institution_name, crime_year) |>
@@ -109,9 +112,11 @@ violent_rates_by_year <- USMCrime_primary |>
   .groups = "drop"
   ) |>
   arrange(desc(rate_per_1000))
+```
   
 # then the test and confidence intervals
 
+```{r}
 violent_rates_by_year <- violent_rates_by_year |>
   rowwise() |>
   mutate(
@@ -131,7 +136,9 @@ violent_rates_by_year |>
     rate_per_1000, lower_95, upper_95
   ) |>
   knitr::kable(digits = 2)
-  
+
+```
+
 # Trials, errors and lessons
 
 I filtered the USM schools (excluding University of Baltimore, UMGC and the University of Maryland Center for Environmental Science) down to their main campuses. The schools are called by their IDs to avoid confusion (e.g., if University of Maryland, Baltimore happens to be confused with UMBC). I also loaded crime data from 2015-2014. This was just a preliminary block to get all the data sorted. 
