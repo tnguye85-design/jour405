@@ -55,9 +55,11 @@ violent_rates_by_year |>
 
 # Z-scores
 
-I used z-scores for each campus, specifically looking at the crime years to find irregular violent crime rates in a given year. For this model, the null hypothesis is that there is no linear relationship between the student enrollment on campus and the reported crime rate. The alternative hypothesis is that there is a linear relationship between student enrollment on campus and the reported crime rate.
+I used z-scores for each campus, specifically because I want to look at the crime year z-scores to find irregular violent crime rates in a given year. For this model, the null hypothesis is that there is no linear relationship between the student enrollment on campus and the reported crime rate. The alternative hypothesis is that there is a linear relationship between student enrollment on campus and the reported crime rate.
 
 This block produces averages for each crime year and the corresponding campus and the standard deviations of violent crime rates per 1,000 enrolled students for each crime year and its corresponding campus. More importantly, the code block produces the z_score for each crime year per 1,000 enrolled students.
+
+The averages for the crime years show that there is not an extremely high average rate of crimes per 1,000 enrolled students for each campus throughout the years, which suggest that the campuses are relatively safe per 1,000 enrolled students. For example, in 2024, the average violent crime rate across all of the observed campuses was 2.19 violent crimes per 1,000 enrolled students. This result was low, which suggests that violent crimes per 1,000 students in 2024 was low across the observed campuses. As the highest crime year average, this result also serves as a ceiling for the other crime years. 
 
 ```{r}
 violent_rates_by_year <- violent_rates_by_year %>%
