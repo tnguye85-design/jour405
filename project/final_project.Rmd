@@ -26,7 +26,8 @@ violent_rates_by_year <- USMCrime_primary |>
   mutate(violent = MURD + NEG_M + RAPE + FONDL + INCES + STATR + ROBBE + AGG_A) |>
   group_by(institution_name, crime_year) |>
   summarise(violent = sum(violent),
-            rate_per_1000 = 1000 * sum(violent) / sum(source_enrollment_total)) |>
+            rate_per_1000 = 1000 * sum(violent) / sum(source_enrollment_total),
+            source_enrollment_total = sum(source_enrollment_total)) |>
   arrange(desc(rate_per_1000))
 ```
 # Small multiple line charts
