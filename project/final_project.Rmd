@@ -72,30 +72,14 @@ violent_rates_by_year <- violent_rates_by_year %>%
 
 I displayed the z-scores to more easily visualize randomized z-scores. This helps identify which z-scores are a specific number of standard deviations above the average for each crime year across all nine campuses. The campus names are not listed in this display, but they can be found in the 'violent_rates_by_year' data frame.
 
+The display is in descending order of the most unusual crime year z-scores first (e.g., in 2020, University of Maryland, College Park's crime year z-score was 2.53 for a violent crime rate per 1,000 enrolled students). This makes it easier to identify which z-scores are unusual. The unusual threshold here is any z-score that is 2 or above. 
+
 ```{r}
 violent_rates_by_year %>%
   select(crime_year, rate_per_1000, crime_year_z_score) %>%
   arrange(desc(abs(crime_year_z_score))) %>%
   kable(digits = 2)
 ```
-
-# Crime years with unusual violent crime rates
-
-DO NOT RUN YET. REVIEW FIRST.
-```{r}
-unusual_years <- violent_rates_by_year %>%
-  filter(abs(z_score) > 2) %>%
-  arrange(desc(abs(crime_year_z_score)))
-```
-
-# Display unusual crime years
-
-```{r}
-unusual_years %>%
-  select(crime_year, rate_per_1000, crime_year_z_score) %>%
-  kable(digits = 2)
-```
-
 
 # Highlight unusual years in the time series
 
