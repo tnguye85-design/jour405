@@ -70,7 +70,7 @@ violent_rates_by_year <- violent_rates_by_year %>%
 
 # Display the z-scores
 
-I displayed the z-scores to more easily visualize randomized z-scores. This helps identify which z-scores are a specific number of standard deviations above the average for each crime year across all nine campuses.
+I displayed the z-scores to more easily visualize randomized z-scores. This helps identify which z-scores are a specific number of standard deviations above the average for each crime year across all nine campuses. The campus names are not listed in this display, but they can be found in the 'violent_rates_by_year' data frame.
 
 ```{r}
 violent_rates_by_year %>%
