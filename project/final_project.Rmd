@@ -61,7 +61,7 @@ This block produces averages for each crime year and the corresponding campus an
 
 The averages for the crime years show that there is not an extremely high average rate of crimes per 1,000 enrolled students for each campus throughout the years, which suggest that the campuses are relatively safe per 1,000 enrolled students. For example, in 2024, the average violent crime rate across all of the observed campuses was 2.19 violent crimes per 1,000 enrolled students. This result was low, which suggests that violent crimes per 1,000 students in 2024 was low across the observed campuses. As the highest crime year average, this result also serves as a ceiling for the other crime years. 
 
-The crime year standard deviations explain how much violent crimes varied across the universities. For example, the highest crime year standard deviation was 2.00 in 2024. This suggests a moderately high variation across the campuses for violent crime rates in 2024.
+The crime year standard deviations explain how much violent crimes varied across the universities. For example, the highest crime year standard deviation was 2.00 in 2024. This suggests a moderately high variation across the campuses for violent crime rates in 2024. This makes sense, given how the total enrollment for campuses in 2024 varied greatly (e.g., in 2024, University of Maryland, College Park had the highest total enrollment of 41,725 students, whereas Coppin State had the lowest total enrollment of 2,210). 
 
 ```{r}
 violent_rates_by_year <- violent_rates_by_year %>%
