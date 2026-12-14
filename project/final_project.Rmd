@@ -81,23 +81,6 @@ violent_rates_by_year %>%
   kable(digits = 2)
 ```
 
-# Highlight unusual years in the time series
-
-```{r}
-ggplot(car_thefts, aes(x = month, y = total, color = abs(z_score) > 2)) +
-  geom_line(color = "gray") +
-  geom_point(size = 3) +
-  scale_color_manual(values = c("black", "red"), 
-                     name = "Unusual Value",
-                     labels = c("Normal", "Unusual")) +
-  theme_minimal() +
-  labs(title = "Violent crime rates by year with unusual months highlighted",
-       subtitle = "Unusual years have z-scores with absolute values > 2",
-       x = "Year",
-       y = "Violent crimes")
-```
-
-
 # Confidence intervals using poisson.test()
 
 I used confidence intervals to examine the range where violent crime rates per 1,000 enrolled students is likely fall across the nine observed campuses.
