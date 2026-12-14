@@ -72,7 +72,7 @@ violent_rates_by_year <- violent_rates_by_year %>%
 
 I displayed the z-scores to more easily visualize randomized z-scores. This helps identify which z-scores are a specific number of standard deviations above the average for each crime year across all nine campuses. The campus names are not listed in this display, but they can be found in the 'violent_rates_by_year' data frame.
 
-The display is in descending order of the most unusual crime year z-scores first (e.g., in 2020, University of Maryland, College Park's crime year z-score was 2.53 for a violent crime rate per 1,000 enrolled students). This makes it easier to identify which z-scores are unusual. The unusual threshold here is any z-score that is 2 or above. 
+The display is in descending order of the most unusual crime year z-scores first (e.g., in 2020, University of Maryland, College Park's crime year z-score was 2.53 for a violent crime rate per 1,000 enrolled students). This makes it easier to identify which z-scores are unusual. The unusual threshold here is any z-score that is 2 or above. In the 2020 UMD, College Park example, that school's crime year mean was 0.81. However, the crime year's standard deviation of 0.94 suggests that violent crime rates were dispersed about 0.94 standard deviations from the 2020 average rate of violent crime per 1,000 enrolled students. The 2020 z-score, since it is above the z-score of 2 threshold, suggests that the violent crime rate at UMD, College Park for this year was higher than the average of 0.81.
 
 ```{r}
 violent_rates_by_year %>%
