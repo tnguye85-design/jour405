@@ -88,7 +88,9 @@ However, this visualization shows that the bulk of the z-scores is not unusual. 
 
 Two campuses had crime year z-scores of 0.00: Frostburg State University in 2024 (with a violent crime rate per 1,000 enrolled students of 2.19) and University of Maryland, Baltimore County in 2018 (with a violent crime rate per 1,000 students of 1.56). Because their crime year z-scores were 0.00, this suggests that the violent crime rate for those campuses in those years were equal to those crime year averages. When looking at the 'crime_year_mean' column, Frostburg State University in 2024 had a crime year mean of 2.19, and UMBC had a crime year mean of 1.55 in 2018. While the numbers for UMBC are one value off from the violent crime rate per 1,000 students, the data is sufficient to show that these campuses had a low violent crime rate per 1,000 enrolled students, suggesting that violent crime was low for these campuses and their respective years. This also suggests relative campus safety from violent crime for Frostburg State University in 2024 and UMBC in 2018.
 
-Majority of the crime year z-scores are in the negatives (with the lowest being -1.67). The low crime year z-scores suggest that the violent crime year rates per 1,000 enrolled students may be lower than the average violent crime rates. However, none of these negatives are below -2, which indicates that the low z-scores are not unusual.  
+Majority of the crime year z-scores are in the negatives (with the lowest being -1.67). The low crime year z-scores suggest that the violent crime year rates per 1,000 enrolled students may be lower than the average violent crime rates. However, none of these negatives are below -2, which indicates that the low z-scores are not unusual. 
+
+With majority of the campuses and crime years not  
 
 ```{r}
 violent_rates_by_year %>%
