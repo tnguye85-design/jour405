@@ -120,7 +120,9 @@ violent_rates_by_year <- USMCrime_primary |>
   
 # Testing confidence intervals for the observed USM campuses
 
-This code block runs the confidence test intervals. This test uses a 95% range for plausible values to fall under, which is incorporated into the code through the 'lower_95' and 'upper_95' syntax.
+This code block runs the confidence test intervals. This test uses a 95% range for plausible values to fall under, which is incorporated into the code through the 'lower_95' and 'upper_95' formulas. The 'lower_95' establishes the lower bound/lowest limit where plausible values could fall, whereas the 'upper_95' establishes the upper bound/highest limit where plausible values could fall. The code accounts for violent crime rate per 1,000 enrolled students. The 'T' specifically targets enrollment and how it varies each year to ensure that the all the campuses's enrollments each year are calculated for the confidence interval, as the data would be skewed if it took the exact total enrollment across all campuses and years rather than individually testing for confidence intervals.
+
+The result is displayed from the highest upper and lower bounds to easily identify which campus (and which respective year) has more room for variability in data. For example, in University of Maryland, Eastern Shore in 2024 has the broadest range for where the true estimate of the violent crime rate per 1,000 enrolled students could fall (lower bound of 3.85 violent crime rate per 1,000 enrolled students and upper bound of 9.72 violent crime rate per 1,000 enrolled students).
 
 ```{r}
 violent_rates_by_year <- violent_rates_by_year |>
