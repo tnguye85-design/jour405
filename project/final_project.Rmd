@@ -124,6 +124,12 @@ This code block runs the confidence test intervals. This test uses a 95% range f
 
 The result is displayed from the highest upper and lower bounds to easily identify which campus (and which respective year) has more room for variability in data. For example, in University of Maryland, Eastern Shore in 2024 has the broadest range for where the true estimate of the violent crime rate per 1,000 enrolled students could fall (lower bound of 3.85 violent crime rate per 1,000 enrolled students and upper bound of 9.72 violent crime rate per 1,000 enrolled students).
 
+The confidence interval test doesn't say what the exact violent crime rate per 1,000 enrolled students is. Instead, it gives room for plausibility-- the exact violent crime rate per 1,000 could lie anywhere between the lower and upper bound. Since UMES in 2024 has the broadest range, there is less percision in estimating where UMES's true violent crime rate for 1,000 enrolled students could be. 
+
+In comparison, Bowie State in 2024 has the smallest range (0.00 for the lower bound and 0.59 for the upper bound), but this is only given that Bowie State reported 0 violent crimes that year. In 2024, Bowie State's violent crime rate per 1,000 was 0.000 due to the school reporting no violent crimes. However, the confidence interval tells us that the violent crime rate could be larger than none, up to about 0.59 violent crimes per 1,000 enrolled students that year.
+
+In 2019, University of Maryland, Baltimore had a violent crime rate per 1,000 enrolled students of 0.14. However, this true value could lie anywhere between 0.00 (which may be impossible, given that the crimes were already reported) and 0.77. The upper bound of 0.77 suggests that there were more violent crimes that occurred per 1,000 enrolled students than what was reported by the school. The confidence intervals done for each campus in a given year accounts for undercounting due to individuals not reporting crimes or iinsufficient evidence to arrest or prosecute an individual. 
+
 ```{r}
 violent_rates_by_year <- violent_rates_by_year |>
   rowwise() |>
