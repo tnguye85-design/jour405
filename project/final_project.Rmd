@@ -130,7 +130,7 @@ In comparison, Bowie State in 2024 has the smallest range (0.00 for the lower bo
 
 In 2019, University of Maryland, Baltimore had a violent crime rate per 1,000 enrolled students of 0.14. However, this true value could lie anywhere between 0.00 (which may be impossible, given that the crimes were already reported) and 0.77. The upper bound of 0.77 suggests that there were more violent crimes that occurred per 1,000 enrolled students than what was reported by the school. The confidence intervals done for each campus in a given year accounts for undercounting due to individuals not reporting crimes or iinsufficient evidence to arrest or prosecute an individual. 
 
-However, the confidence intervals can suggest that violent crime rates per 1,000 enrolled students may be higher than actuality. For example, UMES in 2024's violent crime rate per 1,000 enrolled students could be as high as 9.72, making it less safe compared to the violent crime rate of per 1,000 enrolled students of 6.30. Confidence intervals also work inversely: the violent crime rate per 1,000 enrolled students could be lower, and thus safer than what the calculation reads. UMES in 2024's lower bound was 3.85, and a lower violent crime rate per 1,000 enrolled students could suggest 
+However, the confidence intervals can suggest that violent crime rates per 1,000 enrolled students may be higher than actuality. For example, UMES in 2024's violent crime rate per 1,000 enrolled students could be as high as 9.72, making it less safe compared to the violent crime rate of per 1,000 enrolled students of 6.30. Confidence intervals also work inversely: the violent crime rate per 1,000 enrolled students could be lower, and thus safer than what the calculation reads. UMES in 2024's lower bound was 3.85, and a lower violent crime rate per 1,000 enrolled students could suggest the violent crime rate was lower than expected.
 
 ```{r}
 violent_rates_by_year <- violent_rates_by_year |>
@@ -155,10 +155,9 @@ violent_rates_by_year |>
 
 ```
 
-# Analysis
+# Story pitch
 
-
-
+From 2015 to 2024, nine University System of Maryland schools showed relative safety on campus when account for violent crime per 1,000 enrolled students. This analysis only looks at nine of the twelve USM schools; it excludes the University of Baltimore (a school of primarily graduate and professional students); the University of Maryland, Global Campus (which is mainly online and does not have a main campus); and the Center for Environmental Science (a research center). 
 
 # Trials, errors and lessons
 
