@@ -99,25 +99,9 @@ violent_rates_by_year %>%
   kable(digits = 2)
 ```
 
-# Confidence intervals using poisson.test()
+# New data set
 
-I used confidence intervals to examine the range where violent crime rates per 1,000 enrolled students is likely fall across the nine observed campuses.
 
-```{r}
-umes_result <- poisson.test(
-  x = 20,       # Reported incidents
-  T = 3177      # Enrollment
-)
-```
-
-# Rate and confidence interval per 1,000 students
-
-```{r}
-1000 * umes_result$estimate
-1000 * umes_result$conf.int
-```
-
-# For all campuses, you need total enrollment in your summary
 
 ```{r}
 violent_rates_by_year <- USMCrime_primary |>
@@ -132,7 +116,7 @@ violent_rates_by_year <- USMCrime_primary |>
   arrange(desc(rate_per_1000))
 ```
   
-# then the test and confidence intervals
+# Testing confidence intervals for the observed USM campuses
 
 ```{r}
 violent_rates_by_year <- violent_rates_by_year |>
@@ -156,6 +140,11 @@ violent_rates_by_year |>
   knitr::kable(digits = 2)
 
 ```
+
+# Analysis
+
+
+
 
 # Trials, errors and lessons
 
