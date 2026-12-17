@@ -90,7 +90,7 @@ Two campuses had crime year z-scores of 0.00: Frostburg State University in 2024
 
 Majority of the crime year z-scores are in the negatives (with the lowest being -1.67). The low crime year z-scores suggest that the violent crime year rates per 1,000 enrolled students may be lower than the average violent crime rates. However, none of these negatives are below -2, which indicates that the low z-scores are not unusual. 
 
-With majority of the campuses and crime years not  
+Majority of the campuses's crime year z-scores not being unusual may suggest that the the campuses are safe when considering violent crime rates per 1,000 enrolled students.
 
 ```{r}
 violent_rates_by_year %>%
