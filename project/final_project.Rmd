@@ -101,7 +101,7 @@ violent_rates_by_year %>%
 
 # New data set
 
-This code block sorts a previous data set, 'USMCrime_primary,' from highest to lowest to violent crime rates per 1,000 enrolled students. However, another fundamental step in this code block is that it adds the total enrollment of each campus (accounting for how the total enrollment changes each observed year). By adding total enrollment to the new data set ('violent_rates_by_year'), 
+This code block sorts a previous data set, 'USMCrime_primary,' from highest to lowest to violent crime rates per 1,000 enrolled students. However, another fundamental step in this code block is that it adds the total enrollment of each campus (accounting for how the total enrollment changes each observed year). By adding total enrollment to the new data set ('violent_rates_by_year'), I calculated the sum of the total enrollment per each observed campus and year to ensure violent crime rate per 1,000 enrolled students was accounted for in the confidence interval test.
 
 ```{r}
 violent_rates_by_year <- USMCrime_primary |>
