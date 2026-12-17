@@ -157,7 +157,12 @@ violent_rates_by_year |>
 
 # Story pitch
 
-From 2015 to 2024, nine University System of Maryland schools showed relative safety on campus when account for violent crime per 1,000 enrolled students. This analysis only looks at nine of the twelve USM schools; it excludes the University of Baltimore (a school of primarily graduate and professional students); the University of Maryland, Global Campus (which is mainly online and does not have a main campus); and the Center for Environmental Science (a research center). 
+From 2015 to 2024, nine University System of Maryland schools showed relative safety on campus when account for violent crime per 1,000 enrolled students. This analysis only looks at nine of the twelve USM schools; it excludes the University of Baltimore (a school of primarily graduate and professional students); the University of Maryland, Global Campus (which is mainly online and does not have a main campus); and the Center for Environmental Science (a research center). The findings, however, point to the observed USM main campuses being safe, but that schools with a smaller total enrollment having a higher likelihood of experiencing violent crimes per 1,000 enrolled students.  
+
+The tests used violent crime rates per 1,000 students rather than raw counts of violent crimes to ensure that each school and their varying total enrollment had equal standing in the calculations. Therefore, a school with a lower student enrollment like Bowie State University could have the same standing as a school with a larger population like the University of Maryland, College Park. 
+
+A multiple linear regression model showed that schools with a lower total student enrollment showed higher violent crime rates per 1,000 students because there is a smaller population pool to calculate violent crime rate per 1,000 enrolled students for. For example, in 2024, the University of Maryland, Eastern Shore experienced the highest rate of violent crimes per 1,000 students. The violent crime count was 20, but we're focusing on rates for this. The violent crime rate was 6.30. In 2022, Bowie State had a peak of violent crimes with a rate of 5.19. In 2024, Bowie State had the second-most highest crime rate with a rate of 4.72. However, when organizing the data from highest to lowest violent crime rate per 1,000 enrolled students, University of Maryland, Eastern Shore appears in the top 10. Bowie State appears the second-most with three years in the top 10 when organizing by violent crime rates (5.19 in 2022, 4.72 in 2024 and 2.83 in 2023). Coppin State appears the third-most in the top 10 with 3.62 in 2022 and 2.56 in 2018.
+
 
 # Trials, errors and lessons
 
